@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+
+    html {
+        font-family: "Comic Sans MS", "Comic Sans", cursive;
+    }
+
+    body {
+        margin: 0;
+    }
+
+    h1 {
+        @apply sm:text-[36px] md:text-[42px] lg:text-[48px] font-bold;
+    }
+
+    h2 {
+        @apply sm:text-[30px] md:text-[36px] lg:text-[42px] font-bold;
+    }
+
+    h3 {
+        @apply sm:text-[20px] md:text-[24px] lg:text-[32px] font-semibold;
+    }
+
+    h4 {
+        @apply sm:text-[16px] md:text-[18px] lg:text-[22px] font-medium;
+    }
+
+    p {
+        @apply sm:text-[14px] md:text-[16px] leading-7;
+    }
+
+    button {
+        @apply cursor-pointer;
+    }
+}
