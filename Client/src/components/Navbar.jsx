@@ -4,10 +4,6 @@ import { NavLink } from 'react-router-dom'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
     faMagnifyingGlass,
-    faCartShopping,
-    faLocationDot,
-    faUser,
-    faBars,
     faCartArrowDown
 } from "@fortawesome/free-solid-svg-icons";
 import Dropdown from './Dropdown.jsx'
@@ -19,10 +15,10 @@ const Navbar = () => {
 
             <div className='ml-5 flex gap-2 justify-center items-center'>
                 <img src={logo} alt="logo" className='h-18 w-23 rounded-md'/>
-                <h3>Foodie<span className='text-[#dc6601]'>World</span></h3>
+                <h2>Foodie<span className='text-[#dc6601]'>World</span></h2>
             </div>
 
-            <div className='flex gap-20 items-center justify-evenly ml-20'>
+            <div className='flex gap-10 items-center justify-evenly ml-20'>
                 <div className='flex gap-5'>
                     <NavLink to = '/' className={({isActive}) => `${isActive ? "text-[20px] font-medium border-b-3 text-[#dc6601]" : "text-[20px] font-medium text-black"}`}>Home</NavLink>
                     <NavLink to = '/restaurants' className={({isActive}) => `${isActive ? "text-[20px] font-medium border-b-3 text-[#dc6601]" : "text-[20px] font-medium text-black"}`}>Restaurants</NavLink>
@@ -32,6 +28,10 @@ const Navbar = () => {
 
                 <div className='flex gap-5'>
                     <Dropdown />
+
+                    <button>
+                        <FontAwesomeIcon icon={faMagnifyingGlass} className='text-[25px]'/>
+                    </button>
 
                     <button>
                         <FontAwesomeIcon icon={faCartArrowDown} className='text-[25px]'/>

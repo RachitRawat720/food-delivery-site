@@ -20,7 +20,9 @@ const locations = [
     'Aamwala'
 ]
 
-const Dropdown = () => {
+const Dropdown = ({
+    width="w-64"
+}) => {
     const [isOpen, setIsOpen] = useState(false)
     const [search, setSearch] = useState('')
     const dropdownRef = useRef(null)
@@ -52,7 +54,7 @@ const Dropdown = () => {
     }, [])
 
     return (
-        <div ref={dropdownRef} className="relative w-64">
+        <div ref={dropdownRef} className={`relative ${width}`}>
             <div className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 shadow-sm focus-within:border-orange-500">
 
                 <FontAwesomeIcon
