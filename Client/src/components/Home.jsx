@@ -3,50 +3,153 @@ import heroImg from '../assets/images/HomeImages/img1.png'
 import Dropdown from './Dropdown.jsx' 
 import Button from './Button.jsx'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faTruckFast, faShieldHalved, faPercentage } from '@fortawesome/free-solid-svg-icons'
+import { faTruckFast, faShieldHalved, faPercentage, faArrowRight } from '@fortawesome/free-solid-svg-icons'
+import img2 from '../assets/images/HomeImages/img2.png'
+import img3 from '../assets/images/HomeImages/img3.png'
+import img4 from '../assets/images/HomeImages/img4.png'
+import img5 from '../assets/images/HomeImages/img5.png'
+import img6 from '../assets/images/HomeImages/img6.png'
+import img7 from '../assets/images/HomeImages/img7.png'
+import img8 from '../assets/images/HomeImages/img8.png'
+import img9 from '../assets/images/HomeImages/img9.png'
 
 const Home = () => {
     return (
-        <div className='grid grid-cols-2 p-10 bg-linear-to-r from-[#e6ded7] via-[#ede5a4] to-[#f1cdae] gap-5'>
-            <div>
-                <h1>Delicious Food</h1>
-                <h1>Delivered To <span className='text-[#dc6601]'>Your Door</span></h1>
-                <p className='text-[20px] text-[#5e5a5a] mt-5'>Discover the best restaurants, tasty cuisines and exclusive offers - all in one place</p>
+        <div >
+            {/*-------------------------------------- Hero Section -----------------------------------------------*/}
 
-                <div className='flex gap-5 mt-5'>
-                    <Dropdown width="w-100" hover='hover:shadow-md hover:shadow-gray-800 hover:scale-110 duration-100'/>
-                    <Button hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:shadow-md shadow-gray-800'>Find Food</Button>
+            <div className='grid grid-cols-2 p-10 bg-linear-to-r from-[#e6ded7] via-[#ede5a4] to-[#f1cdae] gap-5'>
+                <div>
+                    <h1>Delicious Food</h1>
+                    <h1>Delivered To <span className='text-[#dc6601]'>Your Door</span></h1>
+                    <p className='text-[20px] text-gray-700 mt-5'>Discover the best restaurants, tasty cuisines and exclusive offers - all in one place</p>
+
+                    <div className='flex gap-7 mt-5'>
+                        <Dropdown width="w-100" hover='hover:shadow-md hover:shadow-gray-800 hover:scale-110 duration-100'/>
+                        <Button hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:shadow-md shadow-gray-800'>Find Food</Button>
+                    </div>
+
+                    <div className='flex gap-15 mt-15'>
+                        <div className='flex gap-3 items-center'>
+                            <FontAwesomeIcon icon={faTruckFast} className='text-[40px] text-[#dc6601]'/>
+                            <div className='flex flex-col'>
+                                <p className='text-[18px] font-semibold'>Fast Delivery</p>
+                                <p className='text-gray-600'>30 - 45 mins</p>
+                            </div>
+                        </div>
+
+                        <div className='flex gap-3 items-center'>
+                            <FontAwesomeIcon icon={faShieldHalved} className='text-[40px] text-[#dc6601]'/>
+                            <div className='flex flex-col'>
+                                <p className='text-[18px] font-semibold'>Safe & Secure</p>
+                                <p className='text-gray-600'>Payments</p>
+                            </div>
+                        </div>
+
+                        <div className='flex gap-3 items-center'>
+                            <FontAwesomeIcon icon={faPercentage} className='text-[40px] text-[#dc6601]'/>
+                            <div className='flex flex-col'>
+                                <p className='text-[18px] font-semibold'>Exclusive</p>
+                                <p className='text-gray-600'>Offers</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
-                <div className='flex gap-15 mt-15'>
-                    <div className='flex gap-3 items-center'>
-                        <FontAwesomeIcon icon={faTruckFast} className='text-[40px] text-[#dc6601]'/>
-                        <div className='flex flex-col'>
-                            <p className='text-[18px] font-semibold'>Fast Delivery</p>
-                            <p className='text-gray-600'>30 - 45 mins</p>
-                        </div>
-                    </div>
-
-                    <div className='flex gap-3 items-center'>
-                        <FontAwesomeIcon icon={faShieldHalved} className='text-[40px] text-[#dc6601]'/>
-                        <div className='flex flex-col'>
-                            <p className='text-[18px] font-semibold'>Safe & Secure</p>
-                            <p className='text-gray-600'>Payments</p>
-                        </div>
-                    </div>
-
-                    <div className='flex gap-3 items-center'>
-                        <FontAwesomeIcon icon={faPercentage} className='text-[40px] text-[#dc6601]'/>
-                        <div className='flex flex-col'>
-                            <p className='text-[18px] font-semibold'>Exclusive</p>
-                            <p className='text-gray-600'>Offers</p>
-                        </div>
-                    </div>
+                <div className='flex'>
+                    <img src={heroImg} alt="Hero image" className='w-full rounded-2xl'/>
                 </div>
             </div>
 
-            <div className='flex'>
-                <img src={heroImg} alt="Hero image" className='w-full rounded-2xl'/>
+            {/* -------------------------------- Explore by category section ------------------------------------------*/}
+
+            <div className='flex flex-col p-10'>
+                <div className='flex justify-between'>
+                    <h3>Explore By Category</h3>
+                    <button className='text-[18px] hover:text-[22px] duration-200'>View All <FontAwesomeIcon icon={faArrowRight} /></button>
+                </div>
+
+                <div className='mt-10 flex gap-10'>
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='px-5 py-10 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img2} alt="pizza image" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Pizza</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-20'>
+                                <img src={img3} alt="Pizza image" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Burgers</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img4} alt="Burgers image" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Biriyani</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img5} alt="Biriyani image" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Chinese</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img6} alt="pizza image" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>North Indian</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img7} alt="North Indian" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>South Indian</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img8} alt="South Indian" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Desserts</p>
+                    </div>
+
+                    <div className='flex flex-col gap-2 items-center'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                            <div className='w-35 h-13'>
+                                <img src={img9} alt="desserts" className='rounded-[20%]'/>
+                            </div>
+                        </div>
+
+                        <p className='text-[18px] text-gray-700 font-semibold'>Pizza</p>
+                    </div>
+                </div>
             </div>
         </div>
     )
