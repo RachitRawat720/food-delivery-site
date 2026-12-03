@@ -27,7 +27,7 @@ const Navbar = () => {
                 </div>
 
                 <div className='flex gap-5'>
-                    <Dropdown />
+                    <Dropdown hover='hover:shadow-md hover:shadow-gray-800 hover:scale-110 hover:duration-200'/>
 
                     <button>
                         <FontAwesomeIcon icon={faMagnifyingGlass} className='text-[25px]'/>
@@ -39,11 +39,11 @@ const Navbar = () => {
                 </div>
                 
                 <div className='flex gap-5 ml-10'>
-                    <Button textColor='text-[#dc6601]' bgColor='bg-white' className='border-2 border-[#dc6601]'>
+                    <Button textColor='text-[#dc6601]' bgColor='bg-white' className='border-2 border-[#dc6601]' hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:text-white hover:shadow-md shadow-gray-800'>
                         Login
                     </Button>
 
-                    <Button>
+                    <Button hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:shadow-md shadow-gray-800'>
                         Sign Up
                     </Button>
                 </div>

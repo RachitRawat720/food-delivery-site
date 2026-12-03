@@ -21,7 +21,8 @@ const locations = [
 ]
 
 const Dropdown = ({
-    width="w-64"
+    width="w-64",
+    hover=''
 }) => {
     const [isOpen, setIsOpen] = useState(false)
     const [search, setSearch] = useState('')
@@ -55,7 +56,7 @@ const Dropdown = ({
 
     return (
         <div ref={dropdownRef} className={`relative ${width}`}>
-            <div className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 shadow-sm focus-within:border-orange-500">
+            <div className={`flex items-center gap-3 rounded-xl border border-gray-200 bg-white px-4 py-3 shadow-sm focus-within:border-orange-500 ${hover}`}>
 
                 <FontAwesomeIcon
                     icon={faLocationDot}
