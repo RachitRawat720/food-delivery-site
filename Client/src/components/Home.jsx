@@ -3,7 +3,7 @@ import heroImg from '../assets/images/HomeImages/img1.png'
 import Dropdown from './Dropdown.jsx' 
 import Button from './Button.jsx'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faTruckFast, faShieldHalved, faPercentage, faArrowRight } from '@fortawesome/free-solid-svg-icons'
+import { faTruckFast, faShieldHalved, faPercentage, faArrowRight, faStar, faClock, faTruckMoving } from '@fortawesome/free-solid-svg-icons'
 import img2 from '../assets/images/HomeImages/img2.png'
 import img3 from '../assets/images/HomeImages/img3.png'
 import img4 from '../assets/images/HomeImages/img4.png'
@@ -12,6 +12,10 @@ import img6 from '../assets/images/HomeImages/img6.png'
 import img7 from '../assets/images/HomeImages/img7.png'
 import img8 from '../assets/images/HomeImages/img8.png'
 import img9 from '../assets/images/HomeImages/img9.png'
+import img10 from '../assets/images/HomeImages/img10.png'
+import img11 from '../assets/images/HomeImages/img11.png'
+import img12 from '../assets/images/HomeImages/img12.png'
+import img13 from '../assets/images/HomeImages/img13.png'
 
 const Home = () => {
     return (
@@ -69,8 +73,8 @@ const Home = () => {
                     <button className='text-[18px] hover:text-[22px] duration-200'>View All <FontAwesomeIcon icon={faArrowRight} /></button>
                 </div>
 
-                <div className='mt-10 flex gap-10'>
-                    <div className='flex flex-col gap-2 items-center'>
+                <div className='mt-10 flex gap-15 overflow-x-scroll'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='px-5 py-10 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
                                 <img src={img2} alt="pizza image" className='rounded-[20%]'/>
@@ -80,76 +84,205 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>Pizza</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
-                            <div className='w-35 h-20'>
-                                <img src={img3} alt="Pizza image" className='rounded-[20%]'/>
+                            <div className='w-35 h-13'>
+                                <img src={img3} alt="Burgers image" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>Burgers</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img4} alt="Burgers image" className='rounded-[20%]'/>
+                                <img src={img4} alt="biriyani image" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>Biriyani</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img5} alt="Biriyani image" className='rounded-[20%]'/>
+                                <img src={img5} alt="chinese" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>Chinese</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img6} alt="pizza image" className='rounded-[20%]'/>
+                                <img src={img6} alt="North Indian" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>North Indian</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img7} alt="North Indian" className='rounded-[20%]'/>
+                                <img src={img7} alt="South Indian" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>South Indian</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img8} alt="South Indian" className='rounded-[20%]'/>
+                                <img src={img8} alt="desserts" className='rounded-[20%]'/>
                             </div>
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>Desserts</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
-                                <img src={img9} alt="desserts" className='rounded-[20%]'/>
+                                <img src={img9} alt="Beverages" className='rounded-[20%]'/>
                             </div>
                         </div>
 
-                        <p className='text-[18px] text-gray-700 font-semibold'>Pizza</p>
+                        <p className='text-[18px] text-gray-700 font-semibold'>Beverages</p>
                     </div>
                 </div>
+            </div>
+
+            {/* ------------------------------------ Popular Restaurants ------------------------------------------- */}
+
+            <div className='flex flex-col p-10'>
+                <div className='flex justify-between'>
+                    <h3>Popular Restaurants</h3>
+                    <button className='text-[18px] hover:text-[22px] duration-200'>View All <FontAwesomeIcon icon={faArrowRight} /></button>
+                </div>
+
+                <div className='flex gap-10 mt-8 justify-between'>
+                    <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
+                        <div className='w-full'>
+                            <img src={img10} alt="pizza restaurant" className='rounded-2xl'/>
+                        </div>
+                        <div className='flex flex-col mt-5'>
+                            <div className='flex justify-between pr-2'>
+                                <p className='font-bold text-[18px]'>Pizza Palace</p>
+                                <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                    <FontAwesomeIcon icon={faStar} className='text-white'/>
+                                    <p className='text-white'>4.5</p>
+                                </div>
+                            </div>
+                            
+                            <p className='text-gray-700 text-[14px] mt-3'>Pizza - Italian - Fast Food</p>
+
+                            <div className='flex justify-between'>
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faClock} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>25-35 mins</p>
+                                </div>
+
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faTruckMoving} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>Free delivery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
+                        <div className='w-full'>
+                            <img src={img11} alt="Burger Hub restaurant" className='rounded-2xl'/>
+                        </div>
+                        <div className='flex flex-col mt-5'>
+                            <div className='flex justify-between pr-2'>
+                                <p className='font-bold text-[18px]'>Burger Hub</p>
+                                <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                    <FontAwesomeIcon icon={faStar} className='text-white'/>
+                                    <p className='text-white'>4.2</p>
+                                </div>
+                            </div>
+                            
+                            <p className='text-gray-700 text-[14px] mt-3'>Burger - American - Fast Food</p>
+
+                            <div className='flex justify-between'>
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faClock} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>30-35 mins</p>
+                                </div>
+
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faTruckMoving} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>Rs 40</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
+                        <div className='w-full'>
+                            <img src={img12} alt="Biryani House restaurant" className='rounded-2xl'/>
+                        </div>
+                        <div className='flex flex-col mt-5'>
+                            <div className='flex justify-between pr-2'>
+                                <p className='font-bold text-[18px]'>Biryani House</p>
+                                <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                    <FontAwesomeIcon icon={faStar} className='text-white'/>
+                                    <p className='text-white'>4.7</p>
+                                </div>
+                            </div>
+                            
+                            <p className='text-gray-700 text-[14px] mt-3'>Biryani - North Indian - Mughlai</p>
+
+                            <div className='flex justify-between'>
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faClock} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>40-45 mins</p>
+                                </div>
+
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faTruckMoving} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>Free delivery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
+                        <div className='w-full'>
+                            <img src={img13} alt="Spice villa restaurant" className='rounded-2xl'/>
+                        </div>
+                        <div className='flex flex-col mt-5'>
+                            <div className='flex justify-between pr-2'>
+                                <p className='font-bold text-[18px]'>Spice Villa</p>
+                                <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                    <FontAwesomeIcon icon={faStar} className='text-white'/>
+                                    <p className='text-white'>4.0</p>
+                                </div>
+                            </div>
+                            
+                            <p className='text-gray-700 text-[14px] mt-3'>North Indian - Chinese - Tandoor</p>
+
+                            <div className='flex justify-between'>
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faClock} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>25-35 mins</p>
+                                </div>
+
+                                <div className='flex items-center gap-2'>
+                                    <FontAwesomeIcon icon={faTruckMoving} className='text-[18px] text-gray-700'/>
+                                    <p className='text-gray-700 text-[14px]'>Rs 30</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
             </div>
         </div>
     )
