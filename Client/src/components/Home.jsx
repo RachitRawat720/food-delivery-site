@@ -77,9 +77,9 @@ const Home = () => {
                     <button className='text-[18px] hover:text-[22px] duration-200'>View All <FontAwesomeIcon icon={faArrowRight} /></button>
                 </div>
 
-                <div className='mt-10 flex gap-15 overflow-x-scroll'>
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='px-5 py-10 bg-[#f7c9b7] rounded-[50%]'>
+                <div className='mt-10 flex gap-15'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='px-5 py-10 bg-[#f7c9b7] rounded-[50%] hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img2} alt="pizza image" className='rounded-[20%]'/>
                             </div>
@@ -88,8 +88,8 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>Pizza</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%] hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img3} alt="Burgers image" className='rounded-[20%]'/>
                             </div>
@@ -98,8 +98,8 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>Burgers</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%] hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img4} alt="biriyani image" className='rounded-[20%]'/>
                             </div>
@@ -108,8 +108,8 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>Biriyani</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%] hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img5} alt="chinese" className='rounded-[20%]'/>
                             </div>
@@ -118,8 +118,8 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>Chinese</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]  hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img6} alt="North Indian" className='rounded-[20%]'/>
                             </div>
@@ -128,8 +128,8 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>North Indian</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
-                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
+                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer hover:scale-120 duration-200'>
+                        <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%] hover:bg-[#a3705b]'>
                             <div className='w-35 h-13'>
                                 <img src={img7} alt="South Indian" className='rounded-[20%]'/>
                             </div>
@@ -138,7 +138,7 @@ const Home = () => {
                         <p className='text-[18px] text-gray-700 font-semibold'>South Indian</p>
                     </div>
 
-                    <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
+                    {/* <div className='flex flex-col gap-2 items-center hover:cursor-pointer'>
                         <div className='py-10 px-5 bg-[#f7c9b7] rounded-[50%]'>
                             <div className='w-35 h-13'>
                                 <img src={img8} alt="desserts" className='rounded-[20%]'/>
@@ -156,7 +156,7 @@ const Home = () => {
                         </div>
 
                         <p className='text-[18px] text-gray-700 font-semibold'>Beverages</p>
-                    </div>
+                    </div> */}
                 </div>
             </div>
 
