@@ -19,6 +19,7 @@ import img13 from '../assets/images/HomeImages/img13.png'
 import img14 from '../assets/images/HomeImages/img14.png'
 import img15 from '../assets/images/HomeImages/img15.png'
 import img16 from '../assets/images/HomeImages/img16.png'
+import Footer from './Footer.jsx'
 
 const Home = () => {
     return (
@@ -289,7 +290,7 @@ const Home = () => {
 
             {/* -------------------------------------- Offers section ---------------------------------- */}
         
-            <div className='flex flex-col gap-15 p-10'>
+            <div className='flex flex-col gap-15 px-10 pt-10 pb-20'>
                 <h3>Best Offers for You</h3>
 
                 <div className='flex gap-10'>
@@ -322,6 +323,8 @@ const Home = () => {
 
                 </div>
             </div>
+
+            <Footer />
         </div>
     )
 }
