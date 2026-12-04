@@ -16,6 +16,9 @@ import img10 from '../assets/images/HomeImages/img10.png'
 import img11 from '../assets/images/HomeImages/img11.png'
 import img12 from '../assets/images/HomeImages/img12.png'
 import img13 from '../assets/images/HomeImages/img13.png'
+import img14 from '../assets/images/HomeImages/img14.png'
+import img15 from '../assets/images/HomeImages/img15.png'
+import img16 from '../assets/images/HomeImages/img16.png'
 
 const Home = () => {
     return (
@@ -282,7 +285,42 @@ const Home = () => {
                     </div>
 
                 </div>
+            </div>
 
+            {/* -------------------------------------- Offers section ---------------------------------- */}
+        
+            <div className='flex flex-col gap-15 p-10'>
+                <h3>Best Offers for You</h3>
+
+                <div className='flex gap-10'>
+                    <div className='h-80 w-120 bg-cover rounded-2xl shadow-xl shadow-gray-400 hover:shadow-black duration-200 hover:-translate-y-10' style={{backgroundImage: `url(${img14})`}}>
+                        <div className='flex flex-col ml-5 mt-10 w-fit'>
+                            <h3 className='text-white'>FLAT</h3>
+                            <h2 className='text-[#f4ff5c]'>50% OFF</h2>
+                            <p className='text-[22px] text-gray-100 mt-8'>On first Order</p>
+                            <Button className='mt-3 w-35' hover='hover:cursor-pointer hover:scale-110 duration-200'>Order now</Button>
+                        </div>
+                    </div>
+
+                    <div className='h-80 w-120 bg-cover rounded-2xl shadow-xl shadow-gray-400 hover:shadow-black duration-200 hover:-translate-y-10' style={{backgroundImage: `url(${img15})`}}>
+                        <div className='flex flex-col ml-5 mt-10 w-fit'>
+                            <h3 className='text-black'>GET</h3>
+                            <h2 className='text-[#c84141]'>Rs 50 OFF</h2>
+                            <p className='text-[18px] text-gray-800 mt-8'>On Orders Above Rs 299</p>
+                            <p className='mt-3 border-2 border-[#df7979] rounded-xl pl-2 font-bold'>USE CODE <span className='bg-white rounded-lg px-2'>FOODIE10</span></p>
+                        </div>
+                    </div>
+
+                    <div className='h-80 w-120 bg-cover rounded-2xl shadow-xl shadow-gray-400 hover:shadow-black duration-200 hover:-translate-y-10' style={{backgroundImage: `url(${img16})`}}>
+                        <div className='flex flex-col ml-5 mt-4 w-fit'>
+                            <h3 className='text-gray-700 font-light'>Special</h3>
+                            <h2 className='text-[#312929]'>COMBO MEALS</h2>
+                            <p className='text-[22px] text-gray-700 font-bold mt-8'>Starting at Rs 199</p>
+                            <Button bgColor='bg-black' textColor='text-white' className='mt-8 w-40' hover='hover:cursor-pointer hover:scale-110 duration-200'>Order now</Button>
+                        </div>
+                    </div>
+
+                </div>
             </div>
         </div>
     )
