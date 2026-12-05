@@ -22,18 +22,18 @@ const Footer = () => {
 
             <div className='flex flex-col gap-1 justify-center items-center'>
                 <h4 className='text-white'>Quick Links</h4>
-                <p className='text-gray-200 mt-4 hover:cursor-pointer'>Home</p>
-                <p className='text-gray-200 hover:cursor-pointer'>Restaurant</p>
-                <p className='text-gray-200 hover:cursor-pointer'>Offers</p>
-                <p className='text-gray-200 hover:cursor-pointer'>About us</p>
+                <p className='text-gray-200 mt-4 hover:cursor-pointer hover:underline'>Home</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>Restaurant</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>Offers</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>About us</p>
             </div>
 
             <div className='flex flex-col gap-1 justify-center items-center'>
                 <h4 className='text-white'>Help & Support</h4>
-                <p className='text-gray-200 mt-4 hover:cursor-pointer'>FAQs</p>
-                <p className='text-gray-200 hover:cursor-pointer'>Contact us</p>
-                <p className='text-gray-200 hover:cursor-pointer'>Terms & Conditions</p>
-                <p className='text-gray-200 hover:cursor-pointer'>Privacy Policy</p>
+                <p className='text-gray-200 mt-4 hover:cursor-pointer hover:underline'>FAQs</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>Contact us</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>Terms & Conditions</p>
+                <p className='text-gray-200 hover:cursor-pointer hover:underline'>Privacy Policy</p>
             </div>
         </div>
     )
