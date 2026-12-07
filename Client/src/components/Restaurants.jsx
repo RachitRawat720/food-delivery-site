@@ -1,60 +1,46 @@
 import React, { useState } from 'react'
 import headingImg from '../assets/images/RestaurantPageImages/headingImg.png'
 import Dropdown from './Dropdown'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faFilter } from '@fortawesome/free-solid-svg-icons'
+import RestaurantsFilter from './RestaurantsFilter.jsx'
+import restaurants from './RestaurantData.js'
 
 const Restaurants = () => {
 
     const [ selectedCuisines, setSelectedCuisines ] = useState([])
-    const [ selectedRating, setSelectedRating ] = useState('all')
-    const [ selectedTime, setSelectedTime ] = useState([])
-    const [showDelivery, setShowDelivery] = useState(false)
+    const [ selectedRating, setSelectedRating ] = useState("all")
+    const [ selectedTime , setSelectedTime ] = useState([])
 
-    const cuisines = [
-        'North Indian',
-        'Italian',
-        'Chinese',
-        'South Indian',
-        'Fast Food',
-        'Mughlai'
-    ]
+    // Filter Restaurants
+    const filteredRestaurants = restaurants.filter((restaurant) => {
 
-    const ratings = [
-        {label: 'All ratings', value: 'all'},
-        {label: '4.5 & above', value: '4.5'},
-        {label: '4.0 & above', value: '4.0'},
-        {label: '3.5 & above', value: '3.5'}
-    ]
+        // Cuisine filter
+        const matchesCuisine = 
+            selectedCuisines.length === 0 ||
+            restaurant.cuisine.some((cuisine) => 
+                selectedCuisines.includes(cuisine)
+            )
 
-    const deliveryTime = [
-        'Under 20 mins',
-        '20-30 mins',
-        '30-40 mins',
-        '40-50 mins'
-    ]
+        // Rating filter
+        const matchesRating = 
+            selectedRating === 'all' ||
+            restaurants.rating >= Number(selectedRating)
+        
+        // Delivery time filter
+        const matchesTime = 
+            selectedTime.length === 0 ||
+            selectedTime.some((time) => {
+                if (time === 'under 20 mins')
+                    return restaurants.deliveryTime < 20
+            
+                const [min, max] = time.match(/\d+/g).map(Number)
+                return (
+                    restaurants.deliveryTime >= min &&
+                    restaurants.deliveryTime <= max
+                )
+            })
 
-    const handleCuisines = (cuisine) => {
-        setSelectedCuisines((prev) => 
-            prev.includes(cuisine)
-            ? prev.filter((item) => item !== cuisine)
-            : [...prev, cuisine]
-        )
-    }
-
-    const handleTime = (time) => {
-        setSelectedTime((prev) => 
-            prev.includes(time)
-            ? prev.filter((item) => item !== time)
-            : [...prev, time]
-        )
-    }
-
-    const clearFilters = () => {
-        setSelectedCuisines([])
-        setSelectedRating('all')
-        setSelectedTime([])
-    }
+        return matchesCuisine && matchesRating && matchesTime
+    })
 
     return (
         <div>
@@ -77,80 +63,53 @@ const Restaurants = () => {
                 </div>
             </div>
 
-            <div className='flex p-10'>
-                <div className='flex flex-col gap-5 w-80 border-2 p-4'>
-                    <div className='flex justify-between'>
-                        <div className='flex gap-1'>
-                            <FontAwesomeIcon icon={faFilter} className='text-[28px] text-gray-800'/>
-                            <p className='text-[20px] font-semibold text-gray-800'>Filters</p>
-                        </div>
-                        <button className='text-[#dc6601] text-[18px] font-semibold hover:scale-110 duration-200' onClick={clearFilters}>Clear All</button>
-                    </div>
+            <div className='flex gap-20'>
 
-                    <div className='bg-gray-300 w-full h-0.5'></div>
+                {/* ------------------------------------- Restaurants Filter ----------------------------------- */}
 
-                    <p className='text-[17px]'>Cuisines</p>
-                    <div className="space-y-2">
-                        {cuisines.map((cuisine) => (
-                            <label
-                                key={cuisine}
-                                className='flex items-center gap-3 cursor-pointer
-                                text-gray-700'
-                            >
-                                <input
-                                    type='checkbox'
-                                    checked={selectedCuisines.includes(cuisine)}
-                                    onChange={() => handleCuisines(cuisine)}
-                                    className='w-4 h-4 accent-orange-600'
+                <div className='flex gap-20 p-10'>
+                <RestaurantsFilter 
+                    selectedCuisines={selectedCuisines}
+                    setSelectedCuisines={setSelectedCuisines}
+                    selectedRating={selectedRating}
+                    setSelectedRating={setSelectedRating}
+                    selectedTime={selectedTime}
+                    setSelectedTime={setSelectedTime}
+                />
+                </div>
+
+                {/* ------------------------------------------ Filtered Restaurants -------------------------------- */}
+
+                <div className='flex flex-col gap-10'>
+                    <h3>All Restaurants ({filteredRestaurants.length})</h3>
+
+                    <div className='grid grid-cols-3'>
+                        {filteredRestaurants.length > 0 ? 
+                        (filteredRestaurants.map((restaurant) => (
+                            <div key={restaurant.id} className='flex flex-col w-80'>
+                                <img 
+                                    src={restaurant.image} 
+                                    alt={restaurant.name} 
+                                    className='w-full'
                                 />
-                                {cuisine}
-                            </label>
-                        ))}
-                    </div>
-
-                    <p className='text-[17px]'>Ratings</p>
-                    <div className='space-y-2'>
-                        {ratings.map((rating) => (
-                            <label
-                                key={rating.value}
-                                className="flex items-center gap-3 cursor-pointer
-                                text-gray-700"
-                            >
-                                <input
-                                    type='radio'
-                                    name='rating'
-                                    value={rating.value}
-                                    checked={selectedRating === rating.value}
-                                    onChange={() => setSelectedRating(rating.value)}
-                                    className="w-4 h-4 accent-orange-600"
-                                />
-                                {rating.label}
-                            </label>
-                        ))}
-                    </div>
-
-                    <p className='text-[17px]'>Delivery Time</p>
-                    <div className='space-y-2'>
-                        {deliveryTime.map((time) => (
-                            <label
-                                key={time}
-                                className="flex items-center gap-3 cursor-pointer
-                                text-gray-700"
-                            >
-                                <input
-                                    type='radio'
-                                    name='delivery time'
-                                    value={time}
-                                    checked={selectedTime === time}
-                                    onChange={() => setSelectedTime(time)}
-                                    className="w-4 h-4 accent-orange-600"
-                                />
-                                {time}
-                            </label>
-                        ))}
+                                <p>{restaurant.name}</p>
+                                <p>{restaurant.cuisine.join(' - ')}</p>
+                                <span>⭐ {restaurant.rating}</span>
+                                <span>{restaurant.deliveryTime} mins</span>
+                                <span>
+                                    {restaurant.deliveryFee === 0
+                                    ? 'Free delivery'
+                                    : `Rs ${restaurant.deliveryFee}`}
+                                </span>
+                            </div>
+                        ))
+                        ) : (
+                            <p>No Restaurants found</p>
+                        )}
                     </div>
                 </div>
             </div>
+
         </div>
     )
 }
