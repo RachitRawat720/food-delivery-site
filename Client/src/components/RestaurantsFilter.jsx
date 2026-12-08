@@ -17,7 +17,9 @@ const RestaurantsFilter = ({
         'Chinese',
         'South Indian',
         'Fast Food',
-        'Mughlai'
+        'Mughlai',
+        'Street Food',
+        'Snacks'
     ]
 
     const ratings = [
@@ -57,7 +59,7 @@ const RestaurantsFilter = ({
     }
 
     return (
-                <div className='flex flex-col gap-5 w-80 p-8 rounded-2xl shadow-lg hover:shadow-xl hover:scale-105 duration-200 shadow-gray-600'>
+                <div className='flex flex-col gap-5 w-80 p-8 rounded-2xl shadow-lg hover:shadow-xl hover:scale-105 duration-200 shadow-gray-600 h-fit'>
                     <div className='flex justify-between'>
                         <div className='flex gap-1'>
                             <FontAwesomeIcon icon={faFilter} className='text-[28px] text-gray-800'/>

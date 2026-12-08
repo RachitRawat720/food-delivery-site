@@ -1,7 +1,12 @@
-import img10 from '../assets/images/HomeImages/img10.png'
-import img11 from '../assets/images/HomeImages/img11.png'
-import img12 from '../assets/images/HomeImages/img12.png'
-import img13 from '../assets/images/HomeImages/img13.png'
+import PizzaPalace from '../assets/images/RestaurantPageImages/PizzaPalace.png'
+import BurgerHub from '../assets/images/RestaurantPageImages/BurgerHub.png'
+import BiryaniHouse from '../assets/images/RestaurantPageImages/BiryaniHouse.png'
+import SpiceVilla from '../assets/images/RestaurantPageImages/SpiceVilla.png'
+import TandoorTreats from '../assets/images/RestaurantPageImages/TandoorTreats.png'
+import ChinaTown from '../assets/images/RestaurantPageImages/ChinaTown.png'
+import SouthSpice from '../assets/images/RestaurantPageImages/SouthSpice.png'
+import PastaPoint from '../assets/images/RestaurantPageImages/PastaPoint.png'
+import ChaiTime from '../assets/images/RestaurantPageImages/ChaiTime.png'
 
 const restaurants = [
 
@@ -12,7 +17,7 @@ const restaurants = [
         rating: 4.5,
         deliveryTime: 30,
         deliveryFee: 0,
-        image: img10,
+        image: PizzaPalace,
     },
     {
         id: 2,
@@ -21,7 +26,7 @@ const restaurants = [
         rating: 4.2,
         deliveryTime: 35,
         deliveryFee: 40,
-        image: img11,
+        image: BurgerHub,
     },
     {
         id: 3,
@@ -30,7 +35,7 @@ const restaurants = [
         rating: 4.7,
         deliveryTime: 45,
         deliveryFee: 0,
-        image: img12,
+        image: BiryaniHouse,
     },
     {
         id: 4,
@@ -39,16 +44,16 @@ const restaurants = [
         rating: 4.0,
         deliveryTime: 30,
         deliveryFee: 30,
-        image: img12,
+        image: SpiceVilla,
     },
     {
         id: 5,
         name: "Tandoor Treats",
         cuisine: ["North Indian", "Tandoor"],
-        rating: 4.6,
+        rating: 3.9,
         deliveryTime: 40,
         deliveryFee: 0,
-        image: "/images/tandoor.png",
+        image: TandoorTreats,
     },
     {
         id: 6,
@@ -57,7 +62,7 @@ const restaurants = [
         rating: 4.3,
         deliveryTime: 25,
         deliveryFee: 30,
-        image: "/images/chinese.png",
+        image: ChinaTown,
     },
     {
         id: 7,
@@ -66,17 +71,26 @@ const restaurants = [
         rating: 4.4,
         deliveryTime: 30,
         deliveryFee: 0,
-        image: "/images/dosa.png",
+        image: SouthSpice,
     },
     {
         id: 8,
         name: "Pasta Point",
         cuisine: ["Italian", "Continental"],
-        rating: 4.1,
+        rating: 3.8,
         deliveryTime: 40,
         deliveryFee: 40,
-        image: "/images/pasta.png",
+        image: PastaPoint,
     },
+    {
+        id: 9,
+        name: "Chai Time",
+        cuisine: ["Snacks", "Street Food"],
+        rating: 4.2,
+        deliveryTime: 20,
+        deliveryFee: 20,
+        image: ChaiTime,
+    }
 ]
 
 export default restaurants;

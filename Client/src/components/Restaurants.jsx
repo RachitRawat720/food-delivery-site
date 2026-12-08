@@ -1,10 +1,11 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import headingImg from '../assets/images/RestaurantPageImages/headingImg.png'
 import Dropdown from './Dropdown'
+import Footer from './Footer.jsx'
 import RestaurantsFilter from './RestaurantsFilter.jsx'
 import restaurants from './RestaurantData.js'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faStar } from '@fortawesome/free-solid-svg-icons'
+import { faClock, faStar, faTruckMoving } from '@fortawesome/free-solid-svg-icons'
 
 const Restaurants = () => {
 
@@ -70,14 +71,14 @@ const Restaurants = () => {
                 {/* ------------------------------------- Restaurants Filter ----------------------------------- */}
 
                 <div className='flex gap-20'>
-                <RestaurantsFilter 
-                    selectedCuisines={selectedCuisines}
-                    setSelectedCuisines={setSelectedCuisines}
-                    selectedRating={selectedRating}
-                    setSelectedRating={setSelectedRating}
-                    selectedTime={selectedTime}
-                    setSelectedTime={setSelectedTime}
-                />
+                    <RestaurantsFilter 
+                        selectedCuisines={selectedCuisines}
+                        setSelectedCuisines={setSelectedCuisines}
+                        selectedRating={selectedRating}
+                        setSelectedRating={setSelectedRating}
+                        selectedTime={selectedTime}
+                        setSelectedTime={setSelectedTime}
+                    />
                 </div>
 
                 {/* ------------------------------------------ Filtered Restaurants -------------------------------- */}
@@ -85,7 +86,7 @@ const Restaurants = () => {
                 <div className='flex flex-col gap-15'>
                     <h3>All Restaurants ({filteredRestaurants.length})</h3>
 
-                    <div className='flex flex-wrap gap-10'>
+                    <div className='flex flex-wrap gap-10 hover:cursor-pointer'>
                         {filteredRestaurants.length > 0 ? 
                         (filteredRestaurants.map((restaurant) => (
                             <div key={restaurant.id} className='flex flex-col w-[30%] shadow-md hover:shadow-lg hover:shadow-gray-800 hover:scale-110 duration-200 shadow-gray-500 p-3 rounded-xl'>
@@ -96,7 +97,7 @@ const Restaurants = () => {
                                 />
                                 <div className='flex justify-between mt-4'>
                                     <p className='text-[20px] font-bold'>{restaurant.name}</p>
-                                    <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                    <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg mt-2'>
                                         <FontAwesomeIcon icon={faStar} className='text-white'/>
                                         <p className='text-white'>{restaurant.rating}</p>
                                     </div>
@@ -104,21 +105,31 @@ const Restaurants = () => {
 
                                 <p>{restaurant.cuisine.join(' - ')}</p>
                                 <div className='flex justify-between'>
-                                    <span>{restaurant.deliveryTime} mins</span>
-                                    <span>
-                                        {restaurant.deliveryFee === 0
-                                        ? 'Free delivery'
-                                        : `Rs ${restaurant.deliveryFee}`}
-                                    </span>
+                                    <div className='flex items-center gap-2'>
+                                        <FontAwesomeIcon icon={faClock} className='text-[18px] text-gray-700'/>
+                                        <p className='text-gray-700 text-[14px]'>{restaurant.deliveryTime} mins</p>
+                                    </div>
+                                    
+                                    <div className='flex items-center gap-2'>
+                                        <FontAwesomeIcon icon={faTruckMoving} className='text-[18px] text-gray-700'/>
+                                        <p className='text-gray-700 text-[14px]'>
+                                            {restaurant.deliveryFee === 0
+                                            ? 'Free delivery'
+                                            : `Rs ${restaurant.deliveryFee}`}
+                                        </p>
+                                    </div>
                                 </div>
+
                             </div>
                         ))
                         ) : (
-                            <p>No Restaurant found</p>
+                            <p className="text-[22px] font-semibold text-gray-700">No Restaurant found</p>
                         )}
                     </div>
                 </div>
             </div>
+
+            <Footer/>
 
         </div>
     )

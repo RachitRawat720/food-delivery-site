@@ -12,10 +12,10 @@ import img6 from '../assets/images/HomeImages/img6.png'
 import img7 from '../assets/images/HomeImages/img7.png'
 import img8 from '../assets/images/HomeImages/img8.png'
 import img9 from '../assets/images/HomeImages/img9.png'
-import img10 from '../assets/images/HomeImages/img10.png'
-import img11 from '../assets/images/HomeImages/img11.png'
-import img12 from '../assets/images/HomeImages/img12.png'
-import img13 from '../assets/images/HomeImages/img13.png'
+import PizzaPalace from '../assets/images/RestaurantPageImages/PizzaPalace.png'
+import BurgerHub from '../assets/images/RestaurantPageImages/BurgerHub.png'
+import BiryaniHouse from '../assets/images/RestaurantPageImages/BiryaniHouse.png'
+import SpiceVilla from '../assets/images/RestaurantPageImages/SpiceVilla.png'
 import img14 from '../assets/images/HomeImages/img14.png'
 import img15 from '../assets/images/HomeImages/img15.png'
 import img16 from '../assets/images/HomeImages/img16.png'
@@ -171,7 +171,7 @@ const Home = () => {
                 <div className='flex gap-10 mt-8 justify-between'>
                     <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
                         <div className='w-full'>
-                            <img src={img10} alt="pizza restaurant" className='rounded-2xl'/>
+                            <img src={PizzaPalace} alt="PizzaPalace" className='rounded-2xl'/>
                         </div>
                         <div className='flex flex-col mt-5'>
                             <div className='flex justify-between pr-2'>
@@ -200,7 +200,7 @@ const Home = () => {
 
                     <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
                         <div className='w-full'>
-                            <img src={img11} alt="Burger Hub restaurant" className='rounded-2xl'/>
+                            <img src={BurgerHub} alt="BurgerHub" className='rounded-2xl'/>
                         </div>
                         <div className='flex flex-col mt-5'>
                             <div className='flex justify-between pr-2'>
@@ -229,7 +229,7 @@ const Home = () => {
 
                     <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
                         <div className='w-full'>
-                            <img src={img12} alt="Biryani House restaurant" className='rounded-2xl'/>
+                            <img src={BiryaniHouse} alt="BiryaniHouse" className='rounded-2xl'/>
                         </div>
                         <div className='flex flex-col mt-5'>
                             <div className='flex justify-between pr-2'>
@@ -258,7 +258,7 @@ const Home = () => {
 
                     <div className='flex flex-col w-[20%] shadow-2xl shadow-gray-400 hover:shadow-black hover:cursor-pointer hover:scale-110 duration-200 p-2 rounded-xl'>
                         <div className='w-full'>
-                            <img src={img13} alt="Spice villa restaurant" className='rounded-2xl'/>
+                            <img src={SpiceVilla} alt="SpiceVilla" className='rounded-2xl'/>
                         </div>
                         <div className='flex flex-col mt-5'>
                             <div className='flex justify-between pr-2'>
