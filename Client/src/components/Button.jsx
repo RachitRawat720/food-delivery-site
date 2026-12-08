@@ -6,11 +6,11 @@ const Button = ({
     bgColor = 'bg-[#dc6601]',
     textColor = 'text-white',
     hover='',
-    className = '',
+    className = 'rounded-xl',
     ...props
 }) => {
     return (
-        <button className={`px-6 py-2 rounded-xl font-semibold ${bgColor} ${textColor} ${className} ${hover}`} {...props}>
+        <button className={`px-6 py-2 font-semibold ${bgColor} ${textColor} ${className} ${hover}`} {...props}>
             {children}
         </button>
     )
