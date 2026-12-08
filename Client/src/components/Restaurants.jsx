@@ -3,6 +3,8 @@ import headingImg from '../assets/images/RestaurantPageImages/headingImg.png'
 import Dropdown from './Dropdown'
 import RestaurantsFilter from './RestaurantsFilter.jsx'
 import restaurants from './RestaurantData.js'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faStar } from '@fortawesome/free-solid-svg-icons'
 
 const Restaurants = () => {
 
@@ -23,7 +25,7 @@ const Restaurants = () => {
         // Rating filter
         const matchesRating = 
             selectedRating === 'all' ||
-            restaurants.rating >= Number(selectedRating)
+            restaurant.rating >= Number(selectedRating)
         
         // Delivery time filter
         const matchesTime = 
@@ -34,8 +36,8 @@ const Restaurants = () => {
             
                 const [min, max] = time.match(/\d+/g).map(Number)
                 return (
-                    restaurants.deliveryTime >= min &&
-                    restaurants.deliveryTime <= max
+                    restaurant.deliveryTime >= min &&
+                    restaurant.deliveryTime <= max
                 )
             })
 
@@ -63,11 +65,11 @@ const Restaurants = () => {
                 </div>
             </div>
 
-            <div className='flex gap-20'>
+            <div className='flex gap-10 p-10'>
 
                 {/* ------------------------------------- Restaurants Filter ----------------------------------- */}
 
-                <div className='flex gap-20 p-10'>
+                <div className='flex gap-20'>
                 <RestaurantsFilter 
                     selectedCuisines={selectedCuisines}
                     setSelectedCuisines={setSelectedCuisines}
@@ -80,31 +82,39 @@ const Restaurants = () => {
 
                 {/* ------------------------------------------ Filtered Restaurants -------------------------------- */}
 
-                <div className='flex flex-col gap-10'>
+                <div className='flex flex-col gap-15'>
                     <h3>All Restaurants ({filteredRestaurants.length})</h3>
 
-                    <div className='grid grid-cols-3'>
+                    <div className='flex flex-wrap gap-10'>
                         {filteredRestaurants.length > 0 ? 
                         (filteredRestaurants.map((restaurant) => (
-                            <div key={restaurant.id} className='flex flex-col w-80'>
+                            <div key={restaurant.id} className='flex flex-col w-[30%] shadow-md hover:shadow-lg hover:shadow-gray-800 hover:scale-110 duration-200 shadow-gray-500 p-3 rounded-xl'>
                                 <img 
                                     src={restaurant.image} 
                                     alt={restaurant.name} 
-                                    className='w-full'
+                                    className='w-full rounded-xl'
                                 />
-                                <p>{restaurant.name}</p>
+                                <div className='flex justify-between mt-4'>
+                                    <p className='text-[20px] font-bold'>{restaurant.name}</p>
+                                    <div className='flex gap-1 bg-green-500 items-center px-1 rounded-lg'>
+                                        <FontAwesomeIcon icon={faStar} className='text-white'/>
+                                        <p className='text-white'>{restaurant.rating}</p>
+                                    </div>
+                                </div>
+
                                 <p>{restaurant.cuisine.join(' - ')}</p>
-                                <span>⭐ {restaurant.rating}</span>
-                                <span>{restaurant.deliveryTime} mins</span>
-                                <span>
-                                    {restaurant.deliveryFee === 0
-                                    ? 'Free delivery'
-                                    : `Rs ${restaurant.deliveryFee}`}
-                                </span>
+                                <div className='flex justify-between'>
+                                    <span>{restaurant.deliveryTime} mins</span>
+                                    <span>
+                                        {restaurant.deliveryFee === 0
+                                        ? 'Free delivery'
+                                        : `Rs ${restaurant.deliveryFee}`}
+                                    </span>
+                                </div>
                             </div>
                         ))
                         ) : (
-                            <p>No Restaurants found</p>
+                            <p>No Restaurant found</p>
                         )}
                     </div>
                 </div>
