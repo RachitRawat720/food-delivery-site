@@ -39,7 +39,7 @@ const Navbar = () => {
                 </div>
                 
                 <div className='flex gap-5 ml-10'>
-                    <Button textColor='text-[#dc6601]' bgColor='bg-white' className='border-2 border-[#dc6601]' hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:text-white hover:shadow-md shadow-gray-800'>
+                    <Button textColor='text-[#dc6601]' bgColor='bg-white' className='border-2 border-[#dc6601] rounded-xl' hover='hover:scale-120 duration-200 hover:bg-[#dc6601] hover:text-white hover:shadow-md shadow-gray-800'>
                         Login
                     </Button>
 

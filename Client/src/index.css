@@ -11,11 +11,11 @@
     }
 
     h1 {
-        @apply sm:text-[38px] md:text-[44px] lg:text-[52px] font-bold;
+        @apply sm:text-[38px] md:text-[44px] lg:text-[52px] font-bold leading-15;
     }
 
     h2 {
-        @apply sm:text-[30px] md:text-[36px] lg:text-[42px] font-bold;
+        @apply sm:text-[30px] md:text-[36px] lg:text-[42px] font-bold leading-13;
     }
 
     h3 {
@@ -27,7 +27,7 @@
     }
 
     p {
-        @apply sm:text-[14px] md:text-[16px] leading-7;
+        @apply sm:text-[14px] md:text-[16px] leading-6;
     }
 
     button {
