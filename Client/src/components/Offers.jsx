@@ -8,6 +8,7 @@ import CashbackOffer from '../assets/images/OffersPage/CashbackOffer.png'
 import HdfcBankOffer from '../assets/images/OffersPage/HdfcBankOffer.png'
 import OrderAbove299Offer from '../assets/images/OffersPage/OrderAbove299Offer.png'
 import ThirtyPercentOffer from '../assets/images/OffersPage/ThirtyPercentOffer.png'
+import Footer from './Footer.jsx'
 
 const Offers = () => {
     return (
@@ -29,16 +30,20 @@ const Offers = () => {
             
             {/* ------------------------------------ Offers section ----------------------------- */}
             
-            <div className='px-10 pt-20 pb-10 flex flex-col gap-10'>
+            <div className='px-10 py-20 flex flex-col gap-10'>
                 <h2>Top Offers for You</h2>
                 <div className='flex flex-wrap gap-y-20 gap-x-14 w-full pt-5'>
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col gap-3 hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${FlatRs150Offer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col gap-3
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl'
+                    style={{backgroundImage: `url(${FlatRs150Offer})`}}>
                         <h3>Flat <span className='text-red-700'>Rs 150 OFF</span></h3>
                         <p className='font-medium text-[20px]'>On orders above Rs 499</p>
                         <Button className='rounded-3xl w-fit' hover='hover:scale-120 duration-200'>Claim Offer</Button>
                     </div>
 
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-5 flex flex-col hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${Buy1get1Offer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-5 flex flex-col 
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl' 
+                    style={{backgroundImage: `url(${Buy1get1Offer})`}}>
                         <h3>Buy 1 Get 1</h3>
                         <h2 className='text-[#612fb0]'>FREE</h2>
                         <p className='font-medium text-[18px]'>On selected items</p>
@@ -48,7 +53,9 @@ const Offers = () => {
                         </Button>
                     </div>
 
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-10 flex flex-col hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${ThirtyPercentOffer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-10 flex flex-col 
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl' 
+                    style={{backgroundImage: `url(${ThirtyPercentOffer})`}}>
                         <h3 className='text-[#227232]'>Flat 30% OFF</h3>
                         <p className='font-medium text-[20px] mt-3'>On food from</p>
                         <p className='font-medium text-[20px]'>Top Restaurants</p>
@@ -58,7 +65,9 @@ const Offers = () => {
                         </Button>
                     </div>
 
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${HdfcBankOffer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col 
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl' 
+                    style={{backgroundImage: `url(${HdfcBankOffer})`}}>
                         <h3>Extra <span className='text-[#438da6]'>20% OFF</span></h3>
                         <p className='font-medium text-[20px] mt-3'>with HDFC Bank Cards</p>
                         <Button className='rounded-3xl w-fit flex gap-2 items-center mt-3' hover='hover:scale-120 duration-200' bgColor='bg-[#438da6]'>
@@ -67,7 +76,9 @@ const Offers = () => {
                         </Button>
                     </div>
 
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col gap-3 hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${CashbackOffer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-5 pt-10 flex flex-col gap-3 
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl' 
+                    style={{backgroundImage: `url(${CashbackOffer})`}}>
                         <h3><span className='text-red-700'>Rs 100</span> Cashback</h3>
                         <p className='font-medium text-[20px]'>Via PhonePe Wallet</p>
                         <Button className='rounded-3xl w-fit flex gap-2 items-center mt-3' hover='hover:scale-120 duration-200' bgColor='bg-[#7F00FF]'>
@@ -76,7 +87,9 @@ const Offers = () => {
                         </Button>
                     </div>
 
-                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-10 flex flex-col gap-3 hover:-translate-y-10 duration-200' style={{backgroundImage: `url(${OrderAbove299Offer})`}}>
+                    <div className='w-110 h-60 bg-cover rounded-2xl pl-10 pt-10 flex flex-col gap-3 
+                    hover:-translate-y-10 duration-200 shadow-lg shadow-gray-700 hover:shadow-black hover:shadow-xl' 
+                    style={{backgroundImage: `url(${OrderAbove299Offer})`}}>
                         <h3 className='text-red-800'>Free Delivery</h3>
                         <p className='font-medium text-[20px]'>On orders above Rs 299</p>
                         <Button className='rounded-3xl w-fit flex gap-2 items-center mt-3' hover='hover:scale-120 duration-200' bgColor='bg-red-700'>
@@ -86,6 +99,10 @@ const Offers = () => {
                     </div>
                 </div>
             </div>
+
+            {/* ---------------------------------------------------------------- Footer ----------------------------------------------------------------------------- */}
+
+            <Footer />
         </div>
     )
 }
