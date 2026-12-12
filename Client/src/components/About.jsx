@@ -3,10 +3,13 @@ import AboutStoryImage from '../assets/images/AboutImages/AboutStoryImage.png'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faBoltLightning, faCircleCheck, faHeadset, faStar, faTag, faTruckFast, faUsers, faUtensils } from '@fortawesome/free-solid-svg-icons'
 import Footer from './Footer'
+import MissionImage from '../assets/images/AboutImages/MissionImage.png'
 
 const About = () => {
     return (
         <div>
+            {/* --------------------------------------- Hero section ---------------------------------------- */}
+
             <div className='h-100 bg-cover flex flex-col pl-30 pt-15' style={{backgroundImage: `url(${AboutHero})`}}>
                 <h4 className='text-red-700 font-bold'>About Us</h4>
                 <h2 className='mt-3'>Delivering Delicious</h2>
@@ -16,6 +19,8 @@ const About = () => {
                 <p className='text-[18px]'>delivered quickly and safely</p>
             </div>
 
+            {/* ------------------------------------------- body ----------------------------------------------- */}
+            
             <div className='flex justify-evenly items-center mt-20'>
                 <div className='flex gap-5 bg-red-100 px-10 py-4 rounded-2xl justify-center items-center'>
                     <FontAwesomeIcon icon={faUtensils} className='text-[40px] text-red-600'/>
@@ -98,6 +103,22 @@ const About = () => {
                         <h4 className='font-bold mt-3'>24x7 Support</h4>
                         <p className='text-gray-600 mt-3'>We're always here to</p>
                         <p className='text-gray-600'>help you.</p>
+                    </div>
+                </div>
+
+                <div className='px-15 pt-10 pb-20 justify-center items-center'>
+                    <div className='px-20 py-5 flex bg-red-100 justify-between rounded-3xl'>
+                        <div className='flex flex-col'>
+                            <h3>Our Mission</h3>
+                            <div className='w-25 h-1 bg-red-600 rounded-full'></div>
+
+                            <p className='mt-5 text-[17px] text-gray-600'>To deliver a convenient, reliable, and delightful food</p>
+                            <p className='text-[17px] text-gray-600'>oredering experience the brings people and great food closer</p>
+                        </div>
+
+                        <div className='w-50'>
+                            <img src={MissionImage} alt="mission image" className='rounded-2xl'/>
+                        </div>
                     </div>
                 </div>
             </div>
